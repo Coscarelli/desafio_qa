@@ -1,0 +1,198 @@
+{
+	"id": "4ca7356e-b98d-4fbf-9603-4fdd7c2ec621",
+	"name": "DemoQA API - Part 1 Challenge",
+	"timestamp": "2025-09-29T22:38:18.950Z",
+	"collection_id": "48890327-0b2b2e21-afb7-4032-9a9e-9a47c2bfe7ff",
+	"folder_id": 0,
+	"environment_id": "0",
+	"totalPass": 0,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2025-09-29T22:38:12.794Z",
+	"totalFail": 0,
+	"results": [
+		{
+			"id": "73cda67c-0f78-4e35-86cd-e674e9bf4bbd",
+			"name": "Create User",
+			"url": "https://demoqa.com/Account/v1/User",
+			"time": 983,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				983
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "5f80709d-18a4-48e1-90ea-ba395e562125",
+			"name": "Generate Token",
+			"url": "https://demoqa.com/Account/v1/GenerateToken",
+			"time": 1062,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				1062
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "26d625d6-a9b0-4702-b006-90a234199db2",
+			"name": "Get User",
+			"url": "https://demoqa.com/Account/v1/User/ce2f0305-4824-4183-822b-4fe91e465bdc",
+			"time": 973,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				973
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "b62041e3-b5b5-4de7-a8cf-98f1b5d03622",
+			"name": "Get Books",
+			"url": "https://demoqa.com/BookStore/v1/Books",
+			"time": 234,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				234
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "3c491625-a936-454d-b94b-8f46838e2cba",
+			"name": "Add Book to User",
+			"url": "https://demoqa.com/BookStore/v1/Books",
+			"time": 317,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				317
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "a10bb787-7d06-4219-a1b1-ddc66156ebe8",
+			"name": "Get User with Book",
+			"url": "https://demoqa.com/Account/v1/User/ce2f0305-4824-4183-822b-4fe91e465bdc",
+			"time": 306,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				306
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "8b03135d-9803-4f3a-a953-f9f44597f19f",
+			"name": "Delete Book",
+			"url": "https://demoqa.com/BookStore/v1/Book",
+			"time": 572,
+			"responseCode": {
+				"code": 204,
+				"name": "No Content"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				572
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "6d3b6272-1f7c-4927-8e44-3b78ac777cc0",
+			"name": "Delete User",
+			"url": "https://demoqa.com/Account/v1/User/ce2f0305-4824-4183-822b-4fe91e465bdc",
+			"time": 473,
+			"responseCode": {
+				"code": 204,
+				"name": "No Content"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				473
+			],
+			"allTests": [
+				{}
+			]
+		}
+	],
+	"count": 1,
+	"totalTime": 4920,
+	"collection": {
+		"requests": [
+			{
+				"id": "73cda67c-0f78-4e35-86cd-e674e9bf4bbd",
+				"method": "POST"
+			},
+			{
+				"id": "5f80709d-18a4-48e1-90ea-ba395e562125",
+				"method": "POST"
+			},
+			{
+				"id": "26d625d6-a9b0-4702-b006-90a234199db2",
+				"method": "GET"
+			},
+			{
+				"id": "b62041e3-b5b5-4de7-a8cf-98f1b5d03622",
+				"method": "GET"
+			},
+			{
+				"id": "3c491625-a936-454d-b94b-8f46838e2cba",
+				"method": "POST"
+			},
+			{
+				"id": "a10bb787-7d06-4219-a1b1-ddc66156ebe8",
+				"method": "GET"
+			},
+			{
+				"id": "8b03135d-9803-4f3a-a953-f9f44597f19f",
+				"method": "DELETE"
+			},
+			{
+				"id": "6d3b6272-1f7c-4927-8e44-3b78ac777cc0",
+				"method": "DELETE"
+			}
+		]
+	}
+}
